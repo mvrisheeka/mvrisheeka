@@ -10,14 +10,6 @@
   <img src="./assets/gif_1.gif" width="650" alt="Coding GIF">
 </p>
 
-<br>
-
-## 🌱 About Me
-
-- 🎓 B.Tech in Computer Science & Engineering @ **SRM Institute of Science and Technology**
-- 🔬 Researching at the intersection of **multimodal deep learning, LLMs, and multi-agent systems**
-- 📄 Published & presented author across **5 research papers** - spanning sign language interpretation, MS lesion detection, multi-agent QA, emotion-aware chatbots, and nutrient-aware ML
-- 🤖 Deep into **Agentic AI** - RAG pipelines, multi-persona orchestration, AI safety & guardrails, Agent-to-Agent (A2A) communication
 
 <br>
 
